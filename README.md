@@ -2,6 +2,10 @@
 
 A dark look for the Claude desktop and mobile apps, using the Snazzy terminal colors: slate background, off-white text, sky blue, mint, coral red, pale yellow and hot pink. It is dark only, so Claude stays dark while it is on.
 
+![Preview of the theme: a slate window with a session list, a code change in mint and coral, status labels and the color palette](assets/preview.png)
+
+*A preview drawn with the theme's colors, not a screenshot of the app.*
+
 ## Install
 
 In a terminal:
