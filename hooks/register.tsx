@@ -2,10 +2,9 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 
 import { makeColors } from './make-colors.js'
 
-// The colours in use in the iTerm profile "Tokyo Night", which are Snazzy's. iTerm
-// uses the same dark set in light and dark mode, so this look is dark alone too.
+// The Snazzy terminal palette by Sindre Sorhus. It is a dark set, so this look is dark alone.
 export const { theme, problems } = makeColors({
-  label: 'iTerm Snazzy',
+  label: 'Snazzy',
   only: 'dark',
   roles: {
     accent: '#57c7ff', // ANSI blue

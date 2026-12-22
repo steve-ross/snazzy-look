@@ -1,6 +1,6 @@
 {
-  "name": "iterm-look",
+  "name": "claude-snazzy",
   "owner": { "name": "Steve Ross" },
   "description": "A dark look for the Claude apps in Snazzy terminal colors.",
-  "plugins": [{ "name": "iterm-look", "source": "./" }]
+  "plugins": [{ "name": "claude-snazzy", "source": "./" }]
 }
