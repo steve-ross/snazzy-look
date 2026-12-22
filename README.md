@@ -1,4 +1,4 @@
-# claude-snazzy
+# snazzy-look
 
 The [Snazzy](https://github.com/sindresorhus/iterm2-snazzy) terminal colors by Sindre Sorhus, brought to the Claude desktop and mobile apps: slate background, off-white text, sky blue, mint, coral red, pale yellow and hot pink. It is dark only, so Claude stays dark while it is on.
 
@@ -11,8 +11,8 @@ The [Snazzy](https://github.com/sindresorhus/iterm2-snazzy) terminal colors by S
 In a terminal:
 
 ```
-claude plugin marketplace add steve-ross/claude-snazzy
-claude plugin install claude-snazzy@claude-snazzy
+claude plugin marketplace add steve-ross/snazzy-look
+claude plugin install snazzy-look@snazzy-look
 ```
 
 Then start a new session.
@@ -21,4 +21,4 @@ Then start a new session.
 
 This is an unofficial port: the palette is Snazzy's, and the shades in between were worked out for Claude's interface. The colors are in `hooks/register.tsx`. `hooks/make-colors.js` comes from Claude Code's mod kit and is copied unchanged.
 
-Turn it off with `claude plugin disable claude-snazzy@claude-snazzy`.
+Turn it off with `claude plugin disable snazzy-look@snazzy-look`.
