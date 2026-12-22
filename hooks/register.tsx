@@ -33,8 +33,10 @@ const LOOK: ThemeSetArgs = { colors: theme }
 
 export const register: Register = on => {
   on('session.start', async ($, e, next) => {
-    const set = await $.theme.set(LOOK)
-    if (!set.isDrawn) $.ui.status(set.reason)
+    // A session can start before the app attaches; the app draws the look once it does.
+    await $.theme.set(LOOK)
+    // Clears the notice an earlier version left under the message box.
+    $.ui.status(undefined)
     return next(e)
   })
 }
