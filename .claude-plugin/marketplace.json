@@ -1,0 +1,6 @@
+{
+  "name": "iterm-look",
+  "owner": { "name": "Steve Ross" },
+  "description": "A dark look for the Claude apps in Snazzy terminal colors.",
+  "plugins": [{ "name": "iterm-look", "source": "./" }]
+}
